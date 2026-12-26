@@ -4,6 +4,9 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esas alınır
 
 ## [Yayımlanmadı]
 
+### Kaldırılanlar
+- `_Common/dev/patch_helper.py`: CSV çıktısından ortak rapor katmanına geçişte kullanılan geliştirici aracı. Geçiş bittiği için artık kullanılmıyordu; raporları etkilemez.
+
 ## [0.4.0-alpha] — 2026-12-24
 
 Hiçbir script gerçek bir Microsoft 365 kiracısında denenmedi.
