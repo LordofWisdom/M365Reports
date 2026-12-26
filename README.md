@@ -69,8 +69,8 @@ Get-Help .\11-Get-M365MFAStatusReport.ps1 -Full
 ## Kurulum
 
 ```powershell
-git clone https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts.git
-cd Microsoft-365-PowerShell-Scripts
+git clone https://github.com/LordofWisdom/M365Reports.git
+cd M365Reports
 .\00-Install-M365Modules.ps1
 ```
 

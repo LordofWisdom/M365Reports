@@ -2,7 +2,7 @@
 
 ## English summary
 
-Please **do not open a public issue** for security problems. Report them privately through GitHub: open the repository's **Security** tab and click **Report a vulnerability** ([direct link](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/security/advisories/new)). Only the latest state of the `main` branch is supported. You will get an acknowledgement within 7 days; fixes are best effort (single maintainer). Vulnerabilities in Microsoft 365 services or Microsoft PowerShell modules belong to Microsoft: report them at <https://msrc.microsoft.com/create-report>. Never include tenant data, tokens or credentials in a report.
+Please **do not open a public issue** for security problems. Report them privately through GitHub: open the repository's **Security** tab and click **Report a vulnerability** ([direct link](https://github.com/LordofWisdom/M365Reports/security/advisories/new)). Only the latest state of the `main` branch is supported. You will get an acknowledgement within 7 days; fixes are best effort (single maintainer). Vulnerabilities in Microsoft 365 services or Microsoft PowerShell modules belong to Microsoft: report them at <https://msrc.microsoft.com/create-report>. Never include tenant data, tokens or credentials in a report.
 
 ## Desteklenen sürümler
 
@@ -24,7 +24,7 @@ Proje ön sürüm (0.x) aşamasındadır; yayımlanan sürümlerin hepsi ön sü
 Güvenlik açıklarını **herkese açık issue, tartışma veya pull request olarak bildirmeyin.** GitHub'ın gizli bildirim özelliğini kullanın:
 
 1. Deponun ana sayfasında **Security** sekmesini açın (görünmüyorsa `⋯` menüsünden seçin).
-2. **Report a vulnerability** düğmesine tıklayın ([doğrudan bağlantı](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/security/advisories/new)).
+2. **Report a vulnerability** düğmesine tıklayın ([doğrudan bağlantı](https://github.com/LordofWisdom/M365Reports/security/advisories/new)).
 3. Formu doldurun ve **Submit report** ile gönderin. Bildirim yalnızca bakımcılar ve sizin tarafınızdan görülür.
 
 Bildirime şunları ekleyin:
