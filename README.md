@@ -69,8 +69,8 @@ Get-Help .\11-Get-M365MFAStatusReport.ps1 -Full
 ## Kurulum
 
 ```powershell
-git clone https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts.git
-cd Microsoft-365-PowerShell-Scripts
+git clone https://github.com/LordofWisdom/M365Reports.git
+cd M365Reports
 .\00-Install-M365Modules.ps1
 ```
 
@@ -269,8 +269,7 @@ Scriptler doğru sıralanmaları için kökte `00`–`75` arası numaralandırı
 │   └── dev/
 │       ├── mocks.ps1
 │       ├── parse-check.ps1
-│       ├── smoke-test.ps1
-│       └── patch_helper.py
+│       └── smoke-test.ps1
 ├── src/M365Reports/            # PowerShell modülü (ön sürüm)
 │   ├── M365Reports.psd1  .psm1
 │   ├── requirements.psd1       # Gerekli modüller ve sabit sürümleri

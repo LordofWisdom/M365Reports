@@ -104,9 +104,9 @@
         PSData = @{
             Prerelease   = 'alpha'
             Tags         = @('Microsoft365', 'EntraID', 'ExchangeOnline', 'SharePointOnline', 'MicrosoftTeams', 'Intune', 'Purview', 'Reporting', 'Audit', 'Windows', 'PSEdition_Desktop', 'PSEdition_Core')
-            LicenseUri   = 'https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/blob/main/LICENSE'
-            ProjectUri   = 'https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts'
-            ReleaseNotes = 'https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/blob/main/CHANGELOG.md'
+            LicenseUri   = 'https://github.com/LordofWisdom/M365Reports/blob/main/LICENSE'
+            ProjectUri   = 'https://github.com/LordofWisdom/M365Reports'
+            ReleaseNotes = 'https://github.com/LordofWisdom/M365Reports/blob/main/CHANGELOG.md'
         }
     }
 }

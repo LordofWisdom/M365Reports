@@ -61,8 +61,7 @@ Yazılamayan konumda uyarı verir ve Masaüstüne düşer.
 8. `grep '$ExportPath'` → sıfır sonuç olmalı (StrictMode'da kalan referans hata verir).
    Ayrıca tek nesne dönebilecek pipeline'larda `.Count` kullanma: `@(...).Count` yaz.
 
-`_Common/dev/patch_helper.py` bu adımları otomatikleştirir (`patch(dosya, strict_var_mi, cagri_metni, acma_blogu_turu)`);
-her script için sadece sütun/özet/rozet çağrısını yazmak yeterli. Elle düzenleme gereken yerler (farklı değişken adları,
+Elle düzenleme gereken yerler (farklı değişken adları,
 birden fazla çıktı tablosu, `Write-Host` ile bitmeyen akışlar) için script'e bakıp uyarla.
 
 ## Test (Windows PowerShell 5.1 — bu makinede doğrulandı)

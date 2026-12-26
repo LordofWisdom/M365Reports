@@ -36,8 +36,8 @@ Windows PowerShell 5.1 bütün fonksiyonlar için uygundur. PowerShell 7'de Shar
 
 ## Bağlantılar
 
-- [Kaynak kod ve 76 hazır rapor scripti](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts)
-- [Değişiklik günlüğü](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/blob/main/CHANGELOG.md)
-- [Güvenlik açığı bildirme](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts/blob/main/SECURITY.md)
+- [Kaynak kod ve 76 hazır rapor scripti](https://github.com/LordofWisdom/M365Reports)
+- [Değişiklik günlüğü](https://github.com/LordofWisdom/M365Reports/blob/main/CHANGELOG.md)
+- [Güvenlik açığı bildirme](https://github.com/LordofWisdom/M365Reports/blob/main/SECURITY.md)
 
 MIT lisansı. Ryan Adams'ın [özgün projesinden](https://github.com/Ryan-Adams57/Microsoft-365-PowerShell-Scripts) türetilmiştir.
